@@ -1,0 +1,54 @@
+description = "Engineering Portal tanıtım"
+==
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ this.page.title }} — Engineering Portal</title>
+    <meta name="description" content="İnşaat ve mühendislik ofisleri için proje, iş programı, ekip, yazışma ve saha kayıtlarını bir arada tutan portal.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=Outfit:wght@360;480;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ 'assets/css/site.css'|theme }}">
+</head>
+<body>
+    <header class="top">
+        <a class="mark" href="{{ 'home'|page }}">
+            <span class="mark-seal" aria-hidden="true"></span>
+            <span>Engineering Portal</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menü</button>
+        <nav id="site-nav" class="nav">
+            <a href="#program">İş programı</a>
+            <a href="#ekip">Ekip</a>
+            <a href="#kayitlar">Kayıtlar</a>
+            <a href="#saha">Saha</a>
+            <a href="#moduller">Modüller</a>
+            <a href="#demo">Demo</a>
+            <a href="https://engineering-portal-demo.livstag.com">Demoyu aç</a>
+        </nav>
+    </header>
+    <main>
+        {% page %}
+    </main>
+    <footer class="foot">
+        <div>
+            <strong>Engineering Portal</strong>
+            <p>İnşaat ve mühendislik ofislerinin günlük işini tek yerde tutan tanıtım.</p>
+        </div>
+        <p class="fine">Bu sayfa ürünü anlatır. Denemek için <a href="https://engineering-portal-demo.livstag.com">demoyu</a> açın: demo@ornek.com / demo2026</p>
+    </footer>
+    <script>
+    (function () {
+        var button = document.querySelector('.nav-toggle');
+        var nav = document.getElementById('site-nav');
+        if (!button || !nav) return;
+        button.addEventListener('click', function () {
+            var open = nav.classList.toggle('is-open');
+            button.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+    })();
+    </script>
+</body>
+</html>

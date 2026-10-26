@@ -1,0 +1,199 @@
+title = "Engineering Portal"
+url = "/"
+layout = "site"
+is_hidden = 0
+==
+<section class="hero">
+    <div>
+        <p class="kicker">Mühendislik ofisi için</p>
+        <h1>İşin tamamı tek masada dursun.</h1>
+        <p class="lede">Engineering Portal; projeyi, iş programını, ekibi, yazışmayı ve saha kayıtlarını ayrı dosyalara bölmeden tutar. Bu sayfa ürünü tanıtır.</p>
+        <div class="hero-actions">
+            <a class="button" href="https://engineering-portal-demo.livstag.com">Demoyu aç</a>
+            <a class="button ghost" href="#demo">Demo girişi</a>
+        </div>
+    </div>
+    <div class="stage">
+        <img src="{{ 'assets/images/hero-basin.jpg'|theme }}" alt="Sisli bir vadide, akşam ışığında bir baraj.">
+        <div class="frame" aria-hidden="true">
+            <nav>
+                <strong>Portal</strong>
+                <span class="on">Gün</span>
+                <span>Projeler</span>
+                <span>Görevler</span>
+                <span>Takvim</span>
+                <span>Kişiler</span>
+                <span>Yazışma</span>
+            </nav>
+            <div class="frame-main">
+                <div class="frame-top"><span>Bugün</span><span>3 toplantı · 2 teslim</span></div>
+                <div class="cards">
+                    <div class="card"><small>Açık proje</small><b>18</b></div>
+                    <div class="card"><small>Bekleyen görev</small><b>7</b></div>
+                    <div class="card"><small>Yeni yazı</small><b>4</b></div>
+                </div>
+                <div class="bars"><i></i><i></i><i></i><i></i></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="band">
+    <article>
+        <strong>Proje</strong>
+        <p>Durum, ekip, dosya, görev ve iş programı aynı kartın içinde.</p>
+    </article>
+    <article>
+        <strong>Ekip</strong>
+        <p>Kişiler, birimler ve organizasyon şeması yan yana durur.</p>
+    </article>
+    <article>
+        <strong>Kayıt</strong>
+        <p>Form, yazışma, dosya, araç, taşeron ve envanter dağılmaz.</p>
+    </article>
+</section>
+
+<section class="chapter" id="program">
+    <img class="photo" src="{{ 'assets/images/site-planning.jpg'|theme }}" alt="Ceviz masa üzerinde topoğrafya maketi ve rulo eskiz.">
+    <div class="copy">
+        <p class="kicker">İş programı</p>
+        <h2>Sözleşmedeki adımlar, görev listesinden ayrı.</h2>
+        <p class="plain">Her iş kaleminin başlangıcı, idareye sunuluşu ve onay tarihi vardır. Planın yanında gerçekleşme tarihi durur. İdare dosyayı geri çevirirse aynı kalemin altına açıklama, dönüş ve yeniden gönderim yazılır. Yeni süre ve yeni onay tarihi o kaydın parçasıdır.</p>
+    </div>
+</section>
+
+<section class="chapter reverse">
+    <div class="copy">
+        <p class="kicker">Örnek kalem</p>
+        <h2>Tarih hem sözde hem gerçekleşmede görünür.</h2>
+        <p class="plain">Aşağıdaki tablo örnektir. Gerçek sözleşme rakamları bu tanıtımda yoktur.</p>
+    </div>
+    <div class="sheet">
+        <table>
+            <thead>
+                <tr>
+                    <th>Kalem</th>
+                    <th>Başlangıç</th>
+                    <th>İdareye sunuluş</th>
+                    <th>Onay</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Hidroloji ara raporu</td>
+                    <td>1.06.2026<div class="actual">Gerçekleşme 3.06.2026</div></td>
+                    <td>28.12.2026<div class="actual">Gerçekleşme —</div></td>
+                    <td>26.02.2027<div class="actual">Gerçekleşme —</div></td>
+                </tr>
+                <tr>
+                    <td>Havza planı ara raporu</td>
+                    <td>18.12.2026<div class="actual">Gerçekleşme —</div></td>
+                    <td>16.07.2027<div class="actual">İdareden döndü</div></td>
+                    <td>14.09.2027<div class="actual">Yeni tarih 2.10.2027</div></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section class="chapter" id="ekip">
+    <img class="photo" src="{{ 'assets/images/people-atrium.jpg'|theme }}" alt="Yüksek pencereli bir ofis avlusunda yürüyen ekip.">
+    <div class="copy">
+        <p class="kicker">Kişiler ve şema</p>
+        <h2>İsim de soyad da aynı harften bulunur.</h2>
+        <p class="plain">Kişi listesi harfe göre süzülür: seçilen harf adın veya soyadın başıdır. Kartta unvan, dahili ve birim durur. Organizasyon şeması birimleri yukarıdan aşağı, dosya ağacı gibi bağlar.</p>
+        <div class="org" style="margin-top:1.4rem">
+            <div class="person"><b>Genel müdürlük</b><span>Kök birim</span></div>
+            <div class="stem"></div>
+            <div class="org-row">
+                <div class="person"><b>Planlama</b><span>4 kişi</span></div>
+                <div class="person"><b>Etüt</b><span>6 kişi</span></div>
+                <div class="person"><b>Şantiye</b><span>3 kişi</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="chapter reverse">
+    <div class="copy">
+        <p class="kicker">Görev ve takvim</p>
+        <h2>Görev, iş programının kopyası değildir.</h2>
+        <p class="plain">Görevler listelere ayrılır, kişiye atanır, yorum alır ve takvime düşer. İş programı kendi tablosunda kalır. Takvimde toplantı, izin, seyahat ve görev katmanları üst üste açılır.</p>
+    </div>
+    <img class="photo" src="{{ 'assets/images/schedule-light.jpg'|theme }}" alt="Işık alan bir duvarda boş kartlardan oluşan düzenli bir ızgara.">
+</section>
+
+<section class="chapter" id="kayitlar">
+    <img class="photo" src="{{ 'assets/images/correspondence-desk.jpg'|theme }}" alt="Krem zarflar, kapalı defter ve pirinç ağırlık.">
+    <div class="copy">
+        <p class="kicker">Yazışma, form, dosya</p>
+        <h2>Gelen evrak kaybolmasın.</h2>
+        <p class="plain">Yazışma gelen ve giden olarak durur; konusu, kurumu ve tarihi karttadır. Formlar doldurulur, onaya gider, başvuru izi kalır. Dosyalar sürüm tutar. Proje dosyası ile genel arşiv ayrıdır.</p>
+    </div>
+</section>
+
+<section class="chapter reverse" id="saha">
+    <div class="copy">
+        <p class="kicker">Saha</p>
+        <h2>Araç, taşeron, envanter ve mesai.</h2>
+        <p class="plain">Araçlar rezerve edilir. Taşeronlar projeye bağlanır, sözleşmeleri durur. Envanter sayılır. Çalışma kayıtları saati ve işi yazar. Bildirim, dahil olunan projedeki değişikliği başlık ve metinle düşürür.</p>
+    </div>
+    <img class="photo" src="{{ 'assets/images/fleet-dawn.jpg'|theme }}" alt="Şafakta çakıl bir alanda üç beyaz panelvan.">
+</section>
+
+<section class="modules" id="moduller">
+    <p class="kicker">Bütün modüller</p>
+    <h2>Ofisin günü bu parçalardan kurulur.</h2>
+    <div class="grid">
+        <article class="module"><h3>Gün</h3><p>Açık proje, bekleyen görev ve yeni yazışma aynı bakışta.</p></article>
+        <article class="module"><h3>Projeler</h3><p>Taslak, devam, kontrollük, tamam ve arşiv. Ekip, dosya ve şantiye içeride.</p></article>
+        <article class="module"><h3>Şantiyeler</h3><p>Projenin sahaları, adresi ve sahadaki ekip.</p></article>
+        <article class="module"><h3>İş programı</h3><p>Pursantaj, süre, sunuluş, onay ve gerçekleşme. Kalem altında açıklama.</p></article>
+        <article class="module"><h3>Görevler</h3><p>Liste, atama, yorum, bitiş ve yeniden açma.</p></article>
+        <article class="module"><h3>Takvim</h3><p>Toplantı, izin, seyahat ve görev katmanları.</p></article>
+        <article class="module"><h3>Çalışma kayıtları</h3><p>Saat, kişi ve yapılan iş.</p></article>
+        <article class="module"><h3>Kişiler</h3><p>Ad ve soyad baş harfi, unvan, dahili, birim.</p></article>
+        <article class="module"><h3>Organizasyon</h3><p>Birimler aşağı doğru, kişiler kutunun içinde.</p></article>
+        <article class="module"><h3>Formlar</h3><p>İzin, seyahat ve ofisin kendi formları. Onay sırası.</p></article>
+        <article class="module"><h3>Başvurular</h3><p>Kim neyi ne zaman onayladı ya da geri çevirdi.</p></article>
+        <article class="module"><h3>Yazışma</h3><p>Gelen ve giden evrak, kurum ve referans.</p></article>
+        <article class="module"><h3>Dosyalar</h3><p>Sürüm, klasör ve projeye bağlı arşiv.</p></article>
+        <article class="module"><h3>Araçlar</h3><p>Filo ve rezervasyon.</p></article>
+        <article class="module"><h3>Taşeronlar</h3><p>Firma, proje bağı ve sözleşme.</p></article>
+        <article class="module"><h3>Envanter</h3><p>Malzeme ve zimmet.</p></article>
+        <article class="module"><h3>Bildirim</h3><p>Başlık, içerik ve saat. Projedeki değişimler.</p></article>
+        <article class="module"><h3>Ayarlar</h3><p>Profil, belgeler ve tercih. Üyelik kaydı menüden silinmez.</p></article>
+        <article class="module"><h3>Grup görünümü</h3><p>Bir oturumda grup veya birim yokmuş gibi bakılır, kayıt durur.</p></article>
+    </div>
+</section>
+
+<section class="chapter" id="demo">
+    <div class="copy">
+        <p class="kicker">Demo</p>
+        <h2>Kendi verisi olan bir örnek ofis.</h2>
+        <p class="plain">Tanıtım sayfası kayıt tutmaz. Demo uygulaması ayrı bir veritabanındadır; giren herkes aynı örnek ofisi görür ve işlem yapabilir.</p>
+        <p class="plain">Adres: <a href="https://engineering-portal-demo.livstag.com">engineering-portal-demo.livstag.com</a></p>
+        <p class="plain">Kullanıcı: demo@ornek.com<br>Şifre: demo2026</p>
+        <div class="hero-actions">
+            <a class="button" href="https://engineering-portal-demo.livstag.com">Demoyu aç</a>
+        </div>
+    </div>
+    <img class="photo" src="{{ 'assets/images/studio-team.jpg'|theme }}" alt="Aydınlık bir atölyede makete bakan ekip.">
+</section>
+
+<section class="close">
+    <div>
+        <p class="kicker">Atölye</p>
+        <h2>Maket masasının dijital hali.</h2>
+        <p class="plain">Ekip aynı vadinin üzerinde konuşur. Portal o konuşmanın kaydını, tarihini ve sorumlusunu tutar.</p>
+    </div>
+    <img src="{{ 'assets/images/studio-team.jpg'|theme }}" alt="Üç mühendis, aydınlık bir atölyede vadi maketine bakıyor.">
+</section>
+<section class="chapter">
+    <img class="photo" src="{{ 'assets/images/materials-yard.jpg'|theme }}" alt="Düzenli bir malzeme alanında kereste, kablo ve numuneler.">
+    <div class="copy">
+        <p class="kicker">Envanter</p>
+        <h2>Sahadaki malzeme de ofisin kaydıdır.</h2>
+        <p class="plain">Ne var, kimde, hangi projede. Dağınık depo listeleri yerine tek envanter.</p>
+    </div>
+</section>

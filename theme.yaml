@@ -1,0 +1,7 @@
+name: 'Engineering Portal'
+description: 'Engineering Portal tanıtım teması. Statik sayfalar, veritabanı yok.'
+author: Livstag
+homepage: 'https://engineering-portal.livstag.com'
+code: engineering-portal
+authorCode: Livstag
+database: 0
