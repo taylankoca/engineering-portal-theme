@@ -1,0 +1,58 @@
+description = "Engineering Portal brochure (English)"
+==
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ this.page.title }} — Engineering Portal</title>
+    <meta name="description" content="One portal that keeps projects, work programmes, teams, correspondence and site records together for construction and engineering offices.">
+    <link rel="alternate" hreflang="tr" href="{{ 'home'|page }}">
+    <link rel="alternate" hreflang="en" href="{{ 'en'|page }}">
+    <link rel="alternate" hreflang="x-default" href="{{ 'home'|page }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=Outfit:wght@360;480;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ 'assets/css/site.css'|theme }}">
+</head>
+<body>
+    <header class="top">
+        <a class="mark" href="{{ 'en'|page }}">
+            <span class="mark-seal" aria-hidden="true"></span>
+            <span>Engineering Portal</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="nav">
+            <a href="#program">Work programme</a>
+            <a href="#team">Team</a>
+            <a href="#records">Records</a>
+            <a href="#field">Field</a>
+            <a href="#modules">Modules</a>
+            <a href="#demo">Demo</a>
+            <a href="https://engineering-portal-demo.livstag.com/login?lang=en">Open the demo</a>
+            <a class="lang" href="{{ 'home'|page }}" hreflang="tr" lang="tr" title="Türkçe" aria-label="Türkçe">TR</a>
+        </nav>
+    </header>
+    <main>
+        {% page %}
+    </main>
+    <footer class="foot">
+        <div>
+            <strong>Engineering Portal</strong>
+            <p>A brochure for the portal that keeps the daily work of construction and engineering offices in one place.</p>
+        </div>
+        <p class="fine">This page describes the product. To try it, <a href="https://engineering-portal-demo.livstag.com/login?lang=en">open the demo</a>: demo@ornek.com / demo2026 · <a href="{{ 'home'|page }}" hreflang="tr" lang="tr">Türkçe</a></p>
+    </footer>
+    <script>
+    (function () {
+        var button = document.querySelector('.nav-toggle');
+        var nav = document.getElementById('site-nav');
+        if (!button || !nav) return;
+        button.addEventListener('click', function () {
+            var open = nav.classList.toggle('is-open');
+            button.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+    })();
+    </script>
+</body>
+</html>

@@ -61,6 +61,17 @@ p { margin: 0; }
 .nav { display: flex; gap: 1.25rem; }
 .nav a { text-decoration: none; color: var(--muted); font-size: 0.95rem; }
 .nav a:hover { color: var(--ink); }
+.nav a.lang {
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  align-self: center;
+}
+.nav a.lang:hover { background: var(--ink); color: var(--white); }
 .nav-toggle { display: none; }
 
 .hero, .band, .chapter, .modules, .close {

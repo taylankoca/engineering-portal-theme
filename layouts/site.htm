@@ -7,6 +7,9 @@ description = "Engineering Portal tanıtım"
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ this.page.title }} — Engineering Portal</title>
     <meta name="description" content="İnşaat ve mühendislik ofisleri için proje, iş programı, ekip, yazışma ve saha kayıtlarını bir arada tutan portal.">
+    <link rel="alternate" hreflang="tr" href="{{ 'home'|page }}">
+    <link rel="alternate" hreflang="en" href="{{ 'en'|page }}">
+    <link rel="alternate" hreflang="x-default" href="{{ 'home'|page }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,620&family=Outfit:wght@360;480;600&display=swap" rel="stylesheet">
@@ -26,7 +29,8 @@ description = "Engineering Portal tanıtım"
             <a href="#saha">Saha</a>
             <a href="#moduller">Modüller</a>
             <a href="#demo">Demo</a>
-            <a href="https://engineering-portal-demo.livstag.com">Demoyu aç</a>
+            <a href="https://engineering-portal-demo.livstag.com/login?lang=tr">Demoyu aç</a>
+            <a class="lang" href="{{ 'en'|page }}" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
         </nav>
     </header>
     <main>
@@ -37,7 +41,7 @@ description = "Engineering Portal tanıtım"
             <strong>Engineering Portal</strong>
             <p>İnşaat ve mühendislik ofislerinin günlük işini tek yerde tutan tanıtım.</p>
         </div>
-        <p class="fine">Bu sayfa ürünü anlatır. Denemek için <a href="https://engineering-portal-demo.livstag.com">demoyu</a> açın: demo@ornek.com / demo2026</p>
+        <p class="fine">Bu sayfa ürünü anlatır. Denemek için <a href="https://engineering-portal-demo.livstag.com/login?lang=tr">demoyu</a> açın: demo@ornek.com / demo2026 · <a href="{{ 'en'|page }}" hreflang="en" lang="en">English</a></p>
     </footer>
     <script>
     (function () {
